@@ -1,0 +1,16 @@
+/home/mustapha/code/academic/smet/src/main/java/ma/smet/SmetApplication.java
+/home/mustapha/code/academic/smet/src/main/java/ma/smet/commun/Montant.java
+/home/mustapha/code/academic/smet/src/main/java/ma/smet/config/ConfigMetier.java
+/home/mustapha/code/academic/smet/src/main/java/ma/smet/paiement/adaptateurs/AdaptateurBanque.java
+/home/mustapha/code/academic/smet/src/main/java/ma/smet/paiement/adaptateurs/AdaptateurOperateur.java
+/home/mustapha/code/academic/smet/src/main/java/ma/smet/paiement/adaptateurs/PaiementController.java
+/home/mustapha/code/academic/smet/src/main/java/ma/smet/paiement/metier/GestionPaiements.java
+/home/mustapha/code/academic/smet/src/main/java/ma/smet/paiement/metier/Prestataire.java
+/home/mustapha/code/academic/smet/src/main/java/ma/smet/paiement/metier/ResultatPaiement.java
+/home/mustapha/code/academic/smet/src/main/java/ma/smet/paiement/metier/ServicePaiement.java
+/home/mustapha/code/academic/smet/src/main/java/ma/smet/reservation/adaptateurs/ReservationController.java
+/home/mustapha/code/academic/smet/src/main/java/ma/smet/reservation/metier/Reservation.java
+/home/mustapha/code/academic/smet/src/main/java/ma/smet/reservation/metier/ServiceReservation.java
+/home/mustapha/code/academic/smet/src/main/java/ma/smet/tarification/adaptateurs/CompagnieSimulee.java
+/home/mustapha/code/academic/smet/src/main/java/ma/smet/tarification/metier/CalculTarif.java
+/home/mustapha/code/academic/smet/src/main/java/ma/smet/tarification/metier/TarifsCompagnie.java
